@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Video Artifacts
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.webm
+output/
+
+# Keep the source examples if needed, but generally ignore large media
+!3d-marquee-loop.webm
+
+# System
+.DS_Store
+Thumbs.db
